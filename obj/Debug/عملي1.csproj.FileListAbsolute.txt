@@ -1,0 +1,11 @@
+C:\Users\ZAINON\source\repos\عملي1\bin\Debug\عملي1.exe.config
+C:\Users\ZAINON\source\repos\عملي1\bin\Debug\عملي1.exe
+C:\Users\ZAINON\source\repos\عملي1\bin\Debug\عملي1.pdb
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.csproj.AssemblyReference.cache
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.csproj.SuggestedBindingRedirects.cache
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.Form1.resources
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.Properties.Resources.resources
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.csproj.GenerateResource.cache
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.csproj.CoreCompileInputs.cache
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.exe
+C:\Users\ZAINON\source\repos\عملي1\obj\Debug\عملي1.pdb
